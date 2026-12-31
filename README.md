@@ -1,1 +1,1 @@
-14 NPC portraits (RM + self)
+20 NPC portraits (RM + self)
